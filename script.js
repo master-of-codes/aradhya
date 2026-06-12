@@ -57,18 +57,10 @@ const getGridSizeForLevel = (level) => {
     return 6; // levels 71-200
 };
 
-const ASSETS = Array.from({length: 200}, (_, i) => `assets/images/stage_${i+1}.jpg`);
+const ASSETS = Array.from({length: 7}, (_, i) => `assets/images/stage_${i+1}.jpg`);
 
-const BACKGROUND_IMAGES = [
-    './assets/backgrounds/stage_7.jpg',
-    './assets/backgrounds/stage_1.jpg',
-    './assets/backgrounds/stage_2.jpg',
-    './assets/backgrounds/stage_3.jpg',
-    './assets/backgrounds/stage_4.jpg',
-    './assets/backgrounds/stage_5.jpg',
-    './assets/backgrounds/stage_6.jpg',
-    './assets/backgrounds/stage_7.jpg',
-];
+const BACKGROUND_IMAGES = Array.from({length: 200}, (_, i) => `assets/images/stage_${i+1}.jpg`);
+
 
 const CONFIG = {
     snapDist: 30,
